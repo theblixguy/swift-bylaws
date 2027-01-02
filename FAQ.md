@@ -59,6 +59,13 @@ You can then select view models by name or conformance and use
 Both checks run before a build. The [folder guide] shows the complete rules and
 an example with shared folders for the whole module.
 
+## How stable is the API?
+
+So far, most changes to the API have been additive and I've tried to keep
+existing rules working across releases. I don't anticipate making many
+breaking changes before 1.0, but I can't guarantee source compatibility
+between releases.
+
 ## Which platforms does it run on?
 
 Bylaws supports macOS 14, iOS 13 and Linux with Swift 6.2 or later. Windows is
