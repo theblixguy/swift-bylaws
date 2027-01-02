@@ -21,6 +21,7 @@ Read the [documentation] for guides and the API reference.
 - [How it compares](#how-it-compares)
 - [Benchmarks](#benchmarks)
 - [Documentation](#documentation)
+- [Contributing](#contributing)
 
 ## Why Bylaws?
 
@@ -692,7 +693,12 @@ projects. The times below are in seconds and exclude compilation.
 - [Editor setup]
 - [Frequently asked questions]
 
-Use [GitHub Issues] for bugs, questions and proposed rules.
+## Contributing
+
+We welcome bug reports, questions and proposed rules through [GitHub Issues].
+Bylaws does not accept external pull requests. See the
+[contributing guide](CONTRIBUTING.md) for how to report a bug, request a
+feature or run the checks locally.
 
 ## Licence
 
